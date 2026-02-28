@@ -32,6 +32,20 @@ You can invoke any of these workflows individually, or let the `/auto-developer`
 | **`/systematic-debugging`** | [`systematic-debugging.md`](systematic-debugging.md) | **Investigation:** 4-phase root cause debugging. Investigate before fixing; never guess-and-check.                                |
 | **`/code-review`**          | [`code-review.md`](code-review.md)                   | **Quality Assurance:** Request and act on code review. Mandatory after major features or before merges.                           |
 
+## 🛠️ Getting Started
+
+### Using on a New Computer
+If you are setting up on a new machine:
+1. **Clone the repository**: `git clone https://github.com/sireiw/agent-workflows.git`
+2. **Open in your IDE**: Ensure the folder is part of your active workspace.
+3. **Reference the workflows**: Use the `@[filename]` syntax as usual.
+
+### Pointing the Agent to a Different Directory
+If you move this folder to a different location (e.g., `~/Documents/my-workflows`):
+- **Explicit Instruction**: Tell the agent: *"My workflows are located in [path]. Please use them for this task."*
+- **Workspace Context**: Simply add the folder to your VS Code/Cursor workspace, and the agent will discover them automatically.
+- **Absolute Paths**: You can always reference a workflow via its full path: `@[/absolute/path/to/auto-developer.md]`.
+
 ## 🛠️ How to Use
 
 To use these workflows with your AI agent:
